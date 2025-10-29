@@ -1,0 +1,105 @@
+#include <stdio.h>
+
+int main() {
+
+    char estado;
+    char codigoCarta [4];
+    char nomeCidade [50];
+    int populacao;
+    float area;
+    float pib;
+    int numPontosTuristicos;
+
+        /*Peça para o usuario inserir os dados da primeira carta*/    
+        /*CADASTRO DA CARTA 1 */
+        printf("========== Carta 1 =============\n");
+
+        /*Uma letra de A a H representando um dos oitos estados*/
+        printf("Digite um Estado (A-H): \n");
+        scanf(" %c", &estado ); /*espaço antes %c para ignorar \n pendente */
+
+        /*Letra do estado seguida de um número ex: A01*/
+        printf("Digite a letra do estado seguinda de um número (NÃO ESQUEÇA O ZERO): \n ");
+        scanf("%3s", codigoCarta); /*não precisa do & para strings, e limite de 3 caracteres*/
+
+
+        /*Nome da cidade*/
+        printf("Digite o nome da cidade: \n");
+        scanf(" %49[^\n]", nomeCidade); /*  lê até o final da linha (nome composto)*/
+
+        /*O número de habitantes da cidade*/
+        printf("Digite a quantidade de pessoas da cidade: \n");
+        scanf("%d", &populacao);
+
+        /*Digite a área da cidade em quilometros quadrados*/
+        printf("Digite a área da cidade em quilômetros quadrados: \n");
+        scanf("%f",&area);
+
+        /*Digite o produto interno bruto da cidade valor que a cidade gera de imposto*/
+        printf("Digite o PIB: R$  \n");
+        scanf("%f",&pib);
+
+        /*Digite a quantidade de pontos turisticos na cidade*/
+        printf("Quantos pontos turísticos tem na cidade: \n");
+        scanf("%d", &numPontosTuristicos);
+
+
+
+       /* carta 2*/
+        printf("========== Carta 2 =============\n");
+
+        /*Uma letra de A a H representando um dos oitos estados*/
+        printf("Digite um Estado (A-H): \n");
+        scanf(" %c", &estado ); /*espaço antes %c para ignorar \n pendente */
+
+        /*Letra do estado seguida de um número ex: A01*/
+        printf("Digite a letra do estado seguinda de um número (NÃO ESQUEÇA O ZERO): \n ");
+        scanf("%3s", codigoCarta); /*não precisa do & para strings, e limite de 3 caracteres*/
+
+
+        /*Nome da cidade*/
+        printf("Digite o nome da cidade: \n");
+        scanf(" %49[^\n]", nomeCidade); /*  lê até o final da linha (nome composto)*/
+
+        /*O número de habitantes da cidade*/
+        printf("Digite a quantidade de pessoas da cidade: \n");
+        scanf("%d", &populacao);
+
+        /*Digite a área da cidade em quilometros quadrados*/
+        printf("Digite a área da cidade em quilômetros quadrados: \n");
+        scanf("%f",&area);
+
+        /*Digite o produto interno bruto da cidade valor que a cidade gera de imposto*/
+        printf("Digite o PIB: R$  \n");
+        scanf("%f",&pib);
+
+        /*Digite a quantidade de pontos turisticos na cidade*/
+        printf("Quantos pontos turísticos tem na cidade: \n");
+        scanf("%d", &numPontosTuristicos);
+
+
+        /*Exibição dos dados*/
+        printf("\n           CARTA 01                 \n");
+        printf("Estado: %c\n", estado);
+        printf("Código: %s\n", codigoCarta);
+        printf("Nome da cidade: %s\n", nomeCidade);
+        printf("População: %i\n", populacao);
+        printf("Área: %.2f km²\n", area);
+        printf("PIB: %.2f Bilhões de reais \n", pib);
+        printf("Número de Pontos Turísticos: %d\n", numPontosTuristicos);
+
+
+         
+
+        /*Exibição dos dados*/
+        printf("\n           CARTA 02                 \n");
+        printf("Estado: %c\n", estado);
+        printf("Código: %s\n", codigoCarta);
+        printf("Nome da cidade: %s\n", nomeCidade);
+        printf("População: %i\n", populacao);
+        printf("Área: %.2f km²\n", area);
+        printf("PIB: %.2f Bilhões de reais \n", pib);
+        printf("Número de Pontos Turísticos: %d\n", numPontosTuristicos);
+
+    return 0;
+}
